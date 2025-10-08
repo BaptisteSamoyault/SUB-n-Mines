@@ -1,0 +1,17 @@
+.button {
+    -fx-background-color: lightgray;
+    -fx-border-color: black;
+    -fx-border-width: 1px;
+}
+
+.button:hover {
+    -fx-background-color: lightblue;
+}
+
+#startButton {
+    -fx-background-color: lightgreen;
+}
+
+#startButton:hover {
+    -fx-background-color: darkgreen;
+}
